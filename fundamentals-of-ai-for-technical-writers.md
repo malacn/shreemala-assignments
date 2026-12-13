@@ -86,9 +86,9 @@ Agentic AI systems often incorporate persistent memory, reasoning loops, and orc
 
 ## Assessment results
 
-![Assessment 1 results](../images/technical_writing_and_ai_assessment_results_1.jpg)
+![Assessment 1 results](images/technical_writing_and_ai_assessment_results_1.jpg)
 *Figure 1: Assignment screenshot showing AI fundamentals questions.*
 
-![Assessment 2 results](../images/technical_writing_and_ai_assessment_results_2.jpg)
+![Assessment 2 results](images/technical_writing_and_ai_assessment_results_2.jpg)
 
 *Figure 2: Assignment screenshot showing AI agent and agentic AI questions.*
