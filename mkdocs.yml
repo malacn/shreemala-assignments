@@ -1,0 +1,79 @@
+site_name: AI and Technical Writing Course Assignments
+site_description: "A collection of assignments for the AI and Technical Writing course"
+site_url: "https://your-domain.com/"
+
+hooks:
+  - hooks.py
+
+theme:
+  name: material
+  custom_dir: overrides
+  logo: images/logo.png          # image path, NOT icon.logo
+  # icon.logo is for an icon shortcode like "material/library"
+
+  palette:
+    - scheme: slate
+      primary: indigo
+      accent: pink
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: default
+      primary: green
+      accent: deep-purple
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+  features:
+    - navigation.tabs
+    - navigation.top
+    - search.highlight
+    - search.suggest
+    - content.tabs.link
+    - content.code.copy
+
+  font:
+    text: Roboto
+    code: Fira Code
+
+  icon:
+    repo: fontawesome/brands/github
+
+repo_url: https://github.com/your-org/your-repo
+repo_name: your-org/your-repo
+
+nav:
+  - Home: index.md
+  - Assignments:
+      - AI concepts for technical writers: fundamentals-of-ai-for-technical-writers.md
+      - AI use cases in technical writing workflow: ai-use-cases-in-technical-writing-workflow.md
+      - API documentation with AI:
+          - Create a customer: create-a-customer.md
+          - Create customers in bulk: create-customers-in-bulk.md
+
+markdown_extensions:
+  - meta
+  - md_in_html
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+
+plugins:
+  - search

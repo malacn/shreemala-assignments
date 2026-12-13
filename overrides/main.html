@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block content %}
+  {% if page and page.file %}
+    <a class="md-button md-button--primary"
+       href="{{ page.file.src_uri | url }}"
+       download>
+      ⬇ Download Markdown
+    </a>
+  {% endif %}
+  {{ super() }}
+{% endblock %}
